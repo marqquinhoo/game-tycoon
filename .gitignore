@@ -1,0 +1,15 @@
+# Unity specific
+tycoon/Library/
+tycoon/Logs/
+tycoon/Temp/
+tycoon/obj/
+tycoon/Build/
+
+# User settings
+tycoon/UserSettings/
+
+# Large build artifacts
+tycoon/*.apk
+tycoon/*.abb
+tycoon/*.exe
+tycoon/*.app
